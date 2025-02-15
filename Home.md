@@ -67,7 +67,7 @@ Ensure the following dependencies are installed:
 
 ## Security Policy
 ### Reporting Vulnerabilities
-To report security issues, please open a **private security advisory** on GitHub or contact the project maintainer at [[security@example.com](mailto:security@example.com)](mailto:security@example.com).
+To report security issues, please open a **private security advisory** on GitHub or contact the project maintainer at [[alugolupawan@gmail.com].
 
 ### Fixing Vulnerabilities
 1. Open a **draft security advisory**.
